@@ -28,7 +28,7 @@ pnpm install
 ## Prerequisites
 
 You can find more information about how to create a developer account in
-[BIMobject Embed API Demo App](https://github.com/bimobject/api-documentation/blob/wip/01-getting-started/README.md).
+[BIMobject Embed API Demo App](https://github.com/bimobject/api-documentation/blob/main/01-getting-started/README.md).
 
 Then use the `Client ID` and `Client Secret` to create a `.env.local` file in
 the root directory of this project. The `.env.local` file should look like this:
@@ -52,5 +52,5 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:5173](http://localhost:3000) with your browser to see the
+Open [http://localhost:5173](http://localhost:5173) with your browser to see the
 result.
